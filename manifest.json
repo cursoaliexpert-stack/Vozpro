@@ -1,14 +1,14 @@
 {
-  "name": "VozDoc Pro - Mentor Acadêmico",
+  "name": "VozDoc Pro - Mentor Académico",
   "short_name": "VozDoc Pro",
-  "description": "Seu mentor acadêmico inteligente com voz Gemini HD.",
+  "description": "Mentor inteligente com voz Gemini HD e leitura integral de PDFs.",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#f8fafc",
   "theme_color": "#2563eb",
   "icons": [
     {
-      "src": "./icon-512.png",
+      "src": "https://cdn-icons-png.flaticon.com/512/3135/3135810.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"
